@@ -1,1 +1,2 @@
 Hello World, Hi This is Nithya
+we usually takes input from the user and process
